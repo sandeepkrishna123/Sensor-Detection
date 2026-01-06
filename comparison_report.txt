@@ -1,0 +1,17 @@
+
+ANOMALY DETECTION SUMMARY
+
+Total Records: 1000
+
+--- Z-SCORE METHOD ---
+Precision : 1.0000
+Recall    : 0.6400
+F1 Score  : 0.7805
+Time Taken: 0.000230s
+
+--- ISOLATION FOREST ---
+Precision : 0.8600
+Recall    : 0.8600
+F1 Score  : 0.8600
+Time Taken: 0.337326s
+
